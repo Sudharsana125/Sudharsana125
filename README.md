@@ -2,7 +2,7 @@
 
   <!-- ==================== HERO BANNER ==================== -->
   <img src="./assets/banner.svg" alt="Sudharsana K - AI &amp; Agentic AI Developer" width="100%" />
-
+  
   <br/>
 
   <!-- ==================== DIVIDER ==================== -->
